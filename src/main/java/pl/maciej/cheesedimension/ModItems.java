@@ -60,6 +60,9 @@ public class ModItems {
 	public static final Item CHRISTMAS_MOUSE_SPAWN_EGG = register("christmas_mouse_spawn_egg",
 			new SpawnEggItem(ModEntities.CHRISTMAS_MOUSE, 0xE8DCC8, 0x7A1C2C, new Item.Settings()));
 
+	public static final Item CHURCH_MOUSE_SPAWN_EGG = register("church_mouse_spawn_egg",
+			new SpawnEggItem(ModEntities.CHURCH_MOUSE, 0x1E1B1B, 0xF2EEE4, new Item.Settings()));
+
 	public static final RegistryKey<ItemGroup> GROUP_KEY =
 			RegistryKey.of(RegistryKeys.ITEM_GROUP, CheeseDimensionMod.id("main"));
 
@@ -85,6 +88,7 @@ public class ModItems {
 					entries.add(RAT_KING_SPAWN_EGG);
 					entries.add(ELF_MOUSE_SPAWN_EGG);
 					entries.add(CHRISTMAS_MOUSE_SPAWN_EGG);
+					entries.add(CHURCH_MOUSE_SPAWN_EGG);
 				})
 				.build();
 		Registry.register(Registries.ITEM_GROUP, GROUP_KEY, group);

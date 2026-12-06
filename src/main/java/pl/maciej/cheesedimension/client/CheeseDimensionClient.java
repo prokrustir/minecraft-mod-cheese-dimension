@@ -36,5 +36,7 @@ public class CheeseDimensionClient implements ClientModInitializer {
 				context, CheeseDimensionMod.id("textures/entity/elf_mouse.png")));
 		EntityRendererRegistry.register(ModEntities.CHRISTMAS_MOUSE, context -> new ChristmasMouseEntityRenderer(
 				context, CheeseDimensionMod.id("textures/entity/christmas_mouse.png")));
+		EntityModelLayerRegistry.registerModelLayer(ChurchMouseModel.LAYER, ChurchMouseModel::getTexturedModelData);
+		EntityRendererRegistry.register(ModEntities.CHURCH_MOUSE, ChurchMouseEntityRenderer::new);
 	}
 }
