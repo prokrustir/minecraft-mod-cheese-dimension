@@ -11,6 +11,7 @@ import net.minecraft.world.Heightmap;
 import net.minecraft.entity.passive.IronGolemEntity;
 import pl.maciej.cheesedimension.entity.CheeseGolemEntity;
 import pl.maciej.cheesedimension.entity.ChristmasMouseEntity;
+import pl.maciej.cheesedimension.entity.ChurchMouseEntity;
 import pl.maciej.cheesedimension.entity.FireMouseEntity;
 import pl.maciej.cheesedimension.entity.MoldyMouseEntity;
 import pl.maciej.cheesedimension.entity.MouseEntity;
@@ -66,6 +67,14 @@ public class ModEntities {
 					.maxTrackingRange(10)
 					.build("christmas_mouse"));
 
+	public static final EntityType<ChurchMouseEntity> CHURCH_MOUSE = Registry.register(
+			Registries.ENTITY_TYPE,
+			CheeseDimensionMod.id("church_mouse"),
+			EntityType.Builder.create(ChurchMouseEntity::new, SpawnGroup.MISC)
+					.dimensions(0.5f, 1.5f)
+					.maxTrackingRange(10)
+					.build("church_mouse"));
+
 	public static final EntityType<CheeseGolemEntity> CHEESE_GOLEM = Registry.register(
 			Registries.ENTITY_TYPE,
 			CheeseDimensionMod.id("cheese_golem"),
@@ -79,6 +88,7 @@ public class ModEntities {
 		FabricDefaultAttributeRegistry.register(RAT_KING, RatKingEntity.createRatKingAttributes());
 		FabricDefaultAttributeRegistry.register(ELF_MOUSE, ChristmasMouseEntity.createChristmasMouseAttributes());
 		FabricDefaultAttributeRegistry.register(CHRISTMAS_MOUSE, ChristmasMouseEntity.createChristmasMouseAttributes());
+		FabricDefaultAttributeRegistry.register(CHURCH_MOUSE, ChurchMouseEntity.createChurchMouseAttributes());
 		FabricDefaultAttributeRegistry.register(MOUSE, MouseEntity.createMouseAttributes());
 		FabricDefaultAttributeRegistry.register(MOLDY_MOUSE, MoldyMouseEntity.createMoldyMouseAttributes());
 		FabricDefaultAttributeRegistry.register(FIRE_MOUSE, FireMouseEntity.createFireMouseAttributes());
