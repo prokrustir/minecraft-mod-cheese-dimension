@@ -199,10 +199,10 @@ def windows():
 
 
 def nave_furniture():
-    # Pews (dark oak stairs, back towards the door) on both sides of the aisle.
+    # Pews (dark oak stairs; the backrest is on the door side, so the seats face the altar; a stair's facing is the side of its backrest) on both sides of the aisle.
     for z in range(11, 22, 2):
         for x in (4, 5, 6, 10, 11, 12):
-            put(x, 1, z, "dark_oak_stairs", facing="north", half="bottom", shape="straight", waterlogged=False)
+            put(x, 1, z, "dark_oak_stairs", facing="south", half="bottom", shape="straight", waterlogged=False)
     # Chandeliers hang from the ridge: chain and a lantern.
     ridge_y = WALL_TOP + ROOF_STEPS
     for z in (8, 14, 20):
